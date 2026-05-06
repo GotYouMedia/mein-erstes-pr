@@ -4,7 +4,7 @@ Willkommen zu diesem Übungs-Repository!
 
 ## Was ist das hier?
 
-Dieses Projekt dient dazu, den Ablauf von Pull Requests kenenzulernen.
+Dieses Projekt dient dazu, den Ablauf von Pull Requests kennenzulernen.
 Jeder kann mitmachen und kleine Verbesserungen vorschlagen.
 
 ## Mitmachen
